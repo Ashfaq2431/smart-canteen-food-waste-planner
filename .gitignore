@@ -3,5 +3,7 @@ __pycache__/
 .pytest_cache/
 .streamlit_cache/
 artifacts/final_report.html
+artifacts/one_page_report.html
+~$*
 *.tmp
 .DS_Store

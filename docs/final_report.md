@@ -2,7 +2,7 @@
 
 ## 1. Cover & Abstract
 - **Project Code & Title**: `ML-05` — Smart Canteen Food Waste Planner
-- **Team / Student ID**: `TEAM-ML05-01` (Student / Team Member (Update Before Submission))
+- **Team / Student ID**: `TEAM-ML05-01` (S. Gokula Krishnan)
 - **Mentor**: Assigned Mentor (Update Before Submission)
 - **Data Variant**: Variant-A: Campus Main Canteen (6 Items, 2 Meal Slots, 56 Days)
 - **Model Version**: `v1.0.0`

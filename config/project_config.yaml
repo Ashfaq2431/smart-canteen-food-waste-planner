@@ -2,7 +2,7 @@ project:
   code: "ML-05"
   title: "Smart Canteen Food Waste Planner"
   team_id: "TEAM-ML05-01"
-  student_name: "Student / Team Member (Update Before Submission)"
+  student_name: "S. Gokula Krishnan"
   mentor_name: "Assigned Mentor (Update Before Submission)"
   data_variant: "Variant-A: Campus Main Canteen (6 Items, 2 Meal Slots, 56 Days)"
   model_version: "1.0.0"

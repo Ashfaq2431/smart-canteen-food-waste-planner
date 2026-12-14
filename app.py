@@ -13,6 +13,7 @@ import streamlit as st
 from cli import _load_overrides, predict_next_service, save_manager_override
 from src.acceptance_tests import run_acceptance_tests
 from src.config_loader import ROOT_DIR, load_config
+from src.pipeline import run_full_pipeline
 from src.policies import run_policy_simulation
 from src.reconcile_and_clean import load_manual_closures, run_reconciliation_and_cleaning, save_manual_closure_override
 
@@ -28,6 +29,11 @@ cfg = load_config(ROOT_DIR / "config" / "project_config.yaml")
 art_dir = ROOT_DIR / "artifacts"
 proc_dir = ROOT_DIR / "data" / "processed"
 model_meta_path = ROOT_DIR / "models" / "model_metadata.json"
+model_file_path = ROOT_DIR / "models" / "demand_forecaster_v1.joblib"
+
+if not model_file_path.exists() or not (proc_dir / "canteen_cleaned.csv").exists():
+    with st.spinner("Initializing ML-05 data pipeline and training models..."):
+        run_full_pipeline(regenerate_raw=False, root_dir=ROOT_DIR)
 
 # Header & Food-Safety Disclaimer (NFR-01)
 st.title("Smart Canteen Food Waste Planner (ML-05)")
@@ -144,7 +150,7 @@ with tab1:
                 tooltip=["item_name", "recommended_prep_units", "critical_fractile"],
             )
         )
-        st.altair_chart((chart + pts).properties(height=310), width="stretch")
+        st.altair_chart((chart + pts).properties(height=310), use_container_width=True)
 
         # Manager Override Form (FR-05)
         st.markdown("### Manager Override Log (FR-05)")

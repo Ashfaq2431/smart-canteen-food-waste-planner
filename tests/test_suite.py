@@ -134,6 +134,7 @@ def test_streamlit_dashboard_renders():
     at = AppTest.from_file(str(ROOT_DIR / "app.py"), default_timeout=20)
     at.run()
     assert len(at.exception) == 0
+    assert len(at.error) == 0
     assert len(at.tabs) == 4
     assert len(at.dataframe) >= 6
 
