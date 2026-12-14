@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "total_rows": 336,
+    "open_service_rows": 324,
+    "closure_rows": 12,
+    "cleaning_fixes_count": 16,
+    "reconciliation_counts": {
+      "RECONCILED_OK": 321,
+      "CLOSED_DAY_ZERO": 12,
+      "MISMATCH_AUDIT_REQUIRED": 2,
+      "RECONCILED_WITH_DISPOSAL": 1
+    },
+    "censored_rows": 155,
+    "censoring_rate_open_pct": 47.84,
+    "spot_count_uplift_mean": 1.2736
+  },
+  "events": [
+    {
+      "row_index": 12,
+      "field": "service_date",
+      "raw_value": "12/08/2026",
+      "cleaned_value": "2026-08-12",
+      "action": "Standardized mixed date format to ISO YYYY-MM-DD"
+    },
+    {
+      "row_index": 77,
+      "field": "service_date",
+      "raw_value": "22/08/2026",
+      "cleaned_value": "2026-08-22",
+      "action": "Standardized mixed date format to ISO YYYY-MM-DD"
+    },
+    {
+      "row_index": 145,
+      "field": "service_date",
+      "raw_value": "03/09/2026",
+      "cleaned_value": "2026-09-03",
+      "action": "Standardized mixed date format to ISO YYYY-MM-DD"
+    },
+    {
+      "row_index": 25,
+      "field": "meal_slot",
+      "raw_value": "Lunch ",
+      "cleaned_value": "lunch",
+      "action": "Normalized casing and stripped trailing whitespace"
+    },
+    {
+      "row_index": 64,
+      "field": "meal_slot",
+      "raw_value": "EVENING_SNACK",
+      "cleaned_value": "evening_snack",
+      "action": "Normalized casing and stripped trailing whitespace"
+    },
+    {
+      "row_index": 103,
+      "field": "price_band",
+      "raw_value": "Premium ",
+      "cleaned_value": "premium",
+      "action": "Normalized casing and stripped trailing whitespace"
+    },
+    {
+      "row_index": 190,
+      "field": "day_type",
+      "raw_value": "Exam ",
+      "cleaned_value": "exam",
+      "action": "Normalized casing and stripped trailing whitespace"
+    },
+    {
+      "row_index": 38,
+      "field": "leftover_units",
+      "raw_value": "NaN",
+      "cleaned_value": "0",
+      "action": "Imputed missing leftover_units via prepared - sold - documented_disposal"
+    },
+    {
+      "row_index": 118,
+      "field": "leftover_units",
+      "raw_value": "NaN",
+      "cleaned_value": "0",
+      "action": "Imputed missing leftover_units via prepared - sold - documented_disposal"
+    },
+    {
+      "row_index": 224,
+      "field": "leftover_units",
+      "raw_value": "NaN",
+      "cleaned_value": "0",
+      "action": "Imputed missing leftover_units via prepared - sold - documented_disposal"
+    },
+    {
+      "row_index": 150,
+      "field": "day_type",
+      "raw_value": "regular",
+      "cleaned_value": "closure",
+      "action": "Applied NFR-03 closure override: Unplanned Main Kitchen Water & Power Maintenance Closure"
+    },
+    {
+      "row_index": 151,
+      "field": "day_type",
+      "raw_value": "regular",
+      "cleaned_value": "closure",
+      "action": "Applied NFR-03 closure override: Unplanned Main Kitchen Water & Power Maintenance Closure"
+    },
+    {
+      "row_index": 152,
+      "field": "day_type",
+      "raw_value": "regular",
+      "cleaned_value": "closure",
+      "action": "Applied NFR-03 closure override: Unplanned Main Kitchen Water & Power Maintenance Closure"
+    },
+    {
+      "row_index": 153,
+      "field": "day_type",
+      "raw_value": "regular",
+      "cleaned_value": "closure",
+      "action": "Applied NFR-03 closure override: Unplanned Main Kitchen Water & Power Maintenance Closure"
+    },
+    {
+      "row_index": 154,
+      "field": "day_type",
+      "raw_value": "regular",
+      "cleaned_value": "closure",
+      "action": "Applied NFR-03 closure override: Unplanned Main Kitchen Water & Power Maintenance Closure"
+    },
+    {
+      "row_index": 155,
+      "field": "day_type",
+      "raw_value": "regular",
+      "cleaned_value": "closure",
+      "action": "Applied NFR-03 closure override: Unplanned Main Kitchen Water & Power Maintenance Closure"
+    }
+  ]
+}

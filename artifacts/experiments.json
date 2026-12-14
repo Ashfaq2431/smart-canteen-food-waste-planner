@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "model_version": "1.0.0",
+    "trained_at": "2026-12-14T16:19:35",
+    "random_seed": 42,
+    "split": {
+      "train_rows": 198,
+      "val_rows": 42,
+      "holdout_rows": 84,
+      "train_date_range": [
+        "2026-08-10",
+        "2026-09-13"
+      ],
+      "val_date_range": [
+        "2026-09-14",
+        "2026-09-20"
+      ],
+      "holdout_date_range": [
+        "2026-09-21",
+        "2026-10-04"
+      ]
+    },
+    "features": [
+      "item_id",
+      "meal_slot",
+      "price_band",
+      "day_type",
+      "weather",
+      "day_of_week_num",
+      "is_weekend",
+      "event_flag",
+      "exam_flag",
+      "temp_c",
+      "unit_cost",
+      "selling_price",
+      "lag_1_uncensored",
+      "lag_7_uncensored",
+      "rolling_7_mean_uncensored",
+      "rolling_7_std_uncensored",
+      "rolling_14_mean_uncensored",
+      "rolling_7_mean_obs_sold",
+      "rolling_7_censor_rate"
+    ],
+    "quantiles": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "conformal_margin_80": 4.361,
+    "champion_metrics": {
+      "model_name": "Quantile HGB Champion (Uncensored)",
+      "val_mae_est": 8.81,
+      "holdout_mae_est": 9.51,
+      "holdout_rmse_est": 12.4,
+      "holdout_wape_est_pct": 12.03,
+      "holdout_bias_est": 0.82,
+      "holdout_mae_latent_truth": 9.39,
+      "holdout_bias_latent_truth": 1.93,
+      "holdout_pinball_q75": 4.55,
+      "interval_80_coverage_pct": 66.7
+    }
+  },
+  "results": [
+    {
+      "model_name": "Seasonal Rolling Baseline (Observed)",
+      "val_mae_est": 9.75,
+      "holdout_mae_est": 9.84,
+      "holdout_rmse_est": 12.93,
+      "holdout_wape_est_pct": 12.44,
+      "holdout_bias_est": -3.63,
+      "holdout_mae_latent_truth": 9.38,
+      "holdout_bias_latent_truth": -2.52,
+      "holdout_pinball_q75": 5.83,
+      "interval_80_coverage_pct": null
+    },
+    {
+      "model_name": "Naive GBR (Trained on Censored Sales)",
+      "val_mae_est": 8.62,
+      "holdout_mae_est": 13.44,
+      "holdout_rmse_est": 17.53,
+      "holdout_wape_est_pct": 17.0,
+      "holdout_bias_est": -7.71,
+      "holdout_mae_latent_truth": 12.42,
+      "holdout_bias_latent_truth": -6.6,
+      "holdout_pinball_q75": 8.65,
+      "interval_80_coverage_pct": null
+    },
+    {
+      "model_name": "Ridge Regression (Uncensored Target)",
+      "val_mae_est": 10.98,
+      "holdout_mae_est": 10.17,
+      "holdout_rmse_est": 12.61,
+      "holdout_wape_est_pct": 12.87,
+      "holdout_bias_est": -0.96,
+      "holdout_mae_latent_truth": 9.96,
+      "holdout_bias_latent_truth": 0.16,
+      "holdout_pinball_q75": 5.33,
+      "interval_80_coverage_pct": null
+    },
+    {
+      "model_name": "Random Forest (Uncensored Target)",
+      "val_mae_est": 9.15,
+      "holdout_mae_est": 10.44,
+      "holdout_rmse_est": 12.99,
+      "holdout_wape_est_pct": 13.21,
+      "holdout_bias_est": -1.42,
+      "holdout_mae_latent_truth": 10.21,
+      "holdout_bias_latent_truth": -0.3,
+      "holdout_pinball_q75": 5.58,
+      "interval_80_coverage_pct": null
+    },
+    {
+      "model_name": "Quantile HGB Champion (Uncensored)",
+      "val_mae_est": 8.81,
+      "holdout_mae_est": 9.51,
+      "holdout_rmse_est": 12.4,
+      "holdout_wape_est_pct": 12.03,
+      "holdout_bias_est": 0.82,
+      "holdout_mae_latent_truth": 9.39,
+      "holdout_bias_latent_truth": 1.93,
+      "holdout_pinball_q75": 4.55,
+      "interval_80_coverage_pct": 66.7
+    }
+  ]
+}

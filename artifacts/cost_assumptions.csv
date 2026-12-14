@@ -1,0 +1,7 @@
+item_id,item_name,meal_slot,price_band,unit_cost_inr,selling_price_inr,unit_margin_inr,waste_disposal_cost_inr,overage_cost_Co_inr,shortage_penalty_inr,underage_cost_Cu_inr,critical_fractile_tau,shelf_life_hours,perishability,max_batch_cap
+ITEM-01,Veg Paneer Thali,lunch,premium,55.0,95.0,40.0,10.0,65.0,35.0,75.0,0.5357,3.5,high,165
+ITEM-02,Masala Dosa,lunch,standard,22.0,50.0,28.0,4.0,26.0,20.0,48.0,0.6486,2.0,high,155
+ITEM-03,Curd Rice Bowl,lunch,budget,18.0,40.0,22.0,3.0,21.0,12.0,34.0,0.6182,4.0,medium,120
+ITEM-04,Veg Puff,evening_snack,budget,10.0,25.0,15.0,2.0,12.0,10.0,25.0,0.6757,6.0,low,185
+ITEM-05,Samosa Plate,evening_snack,budget,12.0,30.0,18.0,2.0,14.0,15.0,33.0,0.7021,4.5,medium,195
+ITEM-06,Masala Chai & Snack Cup,evening_snack,standard,14.0,35.0,21.0,3.0,17.0,18.0,39.0,0.6964,2.5,high,175

@@ -1,0 +1,19 @@
+policy,item_id,item_name,waste_units,lost_sales_units,waste_cost_inr,lost_sales_cost_inr,total_cost_inr,net_profit_inr
+Policy A: Seasonal Rolling Baseline,ITEM-01,Veg Paneer Thali,73.0,69.0,4745.0,5175.0,9920.0,35960.0
+Policy A: Seasonal Rolling Baseline,ITEM-02,Masala Dosa,89.0,32.0,2314.0,1536.0,3850.0,21238.0
+Policy A: Seasonal Rolling Baseline,ITEM-03,Curd Rice Bowl,45.0,36.0,945.0,1224.0,2169.0,12241.0
+Policy A: Seasonal Rolling Baseline,ITEM-04,Veg Puff,38.0,94.0,456.0,2350.0,2806.0,13274.0
+Policy A: Seasonal Rolling Baseline,ITEM-05,Samosa Plate,19.0,165.0,266.0,5445.0,5711.0,23161.0
+Policy A: Seasonal Rolling Baseline,ITEM-06,Masala Chai & Snack Cup,23.0,104.0,391.0,4056.0,4447.0,20207.0
+Policy B: Uncensored ML Median (Q50),ITEM-01,Veg Paneer Thali,95.0,57.0,6175.0,4275.0,10450.0,35430.0
+Policy B: Uncensored ML Median (Q50),ITEM-02,Masala Dosa,132.0,43.0,3432.0,2064.0,5496.0,19592.0
+Policy B: Uncensored ML Median (Q50),ITEM-03,Curd Rice Bowl,72.0,20.0,1512.0,680.0,2192.0,12218.0
+Policy B: Uncensored ML Median (Q50),ITEM-04,Veg Puff,73.0,39.0,876.0,975.0,1851.0,14229.0
+Policy B: Uncensored ML Median (Q50),ITEM-05,Samosa Plate,61.0,97.0,854.0,3201.0,4055.0,24817.0
+Policy B: Uncensored ML Median (Q50),ITEM-06,Masala Chai & Snack Cup,50.0,73.0,850.0,2847.0,3697.0,20957.0
+Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01),ITEM-01,Veg Paneer Thali,112.0,46.0,7280.0,3450.0,10730.0,35150.0
+Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01),ITEM-02,Masala Dosa,182.0,26.0,4732.0,1248.0,5980.0,19108.0
+Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01),ITEM-03,Curd Rice Bowl,89.0,10.0,1869.0,340.0,2209.0,12201.0
+Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01),ITEM-04,Veg Puff,105.0,29.0,1260.0,725.0,1985.0,14095.0
+Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01),ITEM-05,Samosa Plate,91.0,58.0,1274.0,1914.0,3188.0,25684.0
+Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01),ITEM-06,Masala Chai & Snack Cup,116.0,39.0,1972.0,1521.0,3493.0,21161.0

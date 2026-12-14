@@ -1,0 +1,8 @@
+service_date,meal_slot,item_id,units_prepared,units_sold,observed_turnaways,stockout_mins_before_close,observer_id,spot_count_notes
+2026-08-21,evening_snack,ITEM-04,85,85,39,55,OBS-INTERN-01,Manual queue tally after stock-out sign posted
+2026-08-21,evening_snack,ITEM-05,111,111,44,62,OBS-INTERN-01,Manual queue tally after stock-out sign posted
+2026-08-21,evening_snack,ITEM-06,94,94,52,73,OBS-INTERN-01,Manual queue tally after stock-out sign posted
+2026-09-11,lunch,ITEM-01,98,98,28,39,OBS-MANAGER-02,Manual queue tally after stock-out sign posted
+2026-09-11,lunch,ITEM-03,54,54,1,8,OBS-MANAGER-02,Manual queue tally after stock-out sign posted
+2026-09-11,evening_snack,ITEM-05,113,113,18,25,OBS-MANAGER-02,Manual queue tally after stock-out sign posted
+2026-09-11,evening_snack,ITEM-06,92,92,4,8,OBS-MANAGER-02,Manual queue tally after stock-out sign posted

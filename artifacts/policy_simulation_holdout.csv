@@ -1,0 +1,4 @@
+policy,horizon_days,total_prep_units,total_waste_units,total_lost_sales_units,stockout_rate_pct,waste_cost_inr,lost_sales_cost_inr,total_mismatch_cost_inr,net_profit_inr,cost_savings_vs_policy_a_inr,profit_gain_vs_policy_a_inr
+Policy A: Seasonal Rolling Baseline,14,6335,287,500,50.0,9117.0,19786.0,28903.0,126081.0,0.0,0.0
+Policy B: Uncensored ML Median (Q50),14,6702,483,329,35.7,13699.0,14042.0,27741.0,127243.0,1162.0,1162.0
+Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01),14,7035,695,208,25.0,18387.0,9198.0,27585.0,127399.0,1318.0,1318.0

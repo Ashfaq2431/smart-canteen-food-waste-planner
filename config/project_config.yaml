@@ -1,0 +1,106 @@
+project:
+  code: "ML-05"
+  title: "Smart Canteen Food Waste Planner"
+  team_id: "TEAM-ML05-01"
+  student_name: "Student / Team Member (Update Before Submission)"
+  mentor_name: "Assigned Mentor (Update Before Submission)"
+  data_variant: "Variant-A: Campus Main Canteen (6 Items, 2 Meal Slots, 56 Days)"
+  model_version: "1.0.0"
+  random_seed: 42
+  currency_symbol: "INR"
+
+data:
+  start_date: "2026-08-10"
+  num_days: 56
+  train_days: 35
+  val_days: 7
+  holdout_days: 14
+  spot_count_days:
+    - "2026-08-21"
+    - "2026-09-11"
+  surprising_demand_day: "2026-09-18"
+  surprising_demand_note: "Unannounced inter-college hackathon workshop combined with heavy evening monsoon rain caused a 68% spike in evening snacks and 42% shift from cold beverages/salad to hot items."
+  closure_days:
+    - date: "2026-08-15"
+      reason: "Independence Day Campus Holiday (Scheduled Closure)"
+    - date: "2026-09-04"
+      reason: "Unplanned Main Kitchen Water & Power Maintenance Closure"
+
+safety:
+  disclaimer: "Decision-support tool only. No automated food-safety judgments. Kitchen staff must inspect batch temperature, hygiene, and holding times before serving."
+  enforce_shelf_life_cap: true
+  max_carryover_for_high_perishable: 0
+
+items:
+  ITEM-01:
+    name: "Veg Paneer Thali"
+    meal_slot: "lunch"
+    price_band: "premium"
+    unit_cost: 55.0
+    selling_price: 95.0
+    waste_disposal_cost: 10.0
+    shortage_penalty: 35.0
+    shelf_life_hours: 3.5
+    perishability: "high"
+    max_batch_cap: 165
+    base_demand: 92
+  ITEM-02:
+    name: "Masala Dosa"
+    meal_slot: "lunch"
+    price_band: "standard"
+    unit_cost: 22.0
+    selling_price: 50.0
+    waste_disposal_cost: 4.0
+    shortage_penalty: 20.0
+    shelf_life_hours: 2.0
+    perishability: "high"
+    max_batch_cap: 155
+    base_demand: 78
+  ITEM-03:
+    name: "Curd Rice Bowl"
+    meal_slot: "lunch"
+    price_band: "budget"
+    unit_cost: 18.0
+    selling_price: 40.0
+    waste_disposal_cost: 3.0
+    shortage_penalty: 12.0
+    shelf_life_hours: 4.0
+    perishability: "medium"
+    max_batch_cap: 120
+    base_demand: 54
+  ITEM-04:
+    name: "Veg Puff"
+    meal_slot: "evening_snack"
+    price_band: "budget"
+    unit_cost: 10.0
+    selling_price: 25.0
+    waste_disposal_cost: 2.0
+    shortage_penalty: 10.0
+    shelf_life_hours: 6.0
+    perishability: "low"
+    max_batch_cap: 185
+    base_demand: 82
+  ITEM-05:
+    name: "Samosa Plate"
+    meal_slot: "evening_snack"
+    price_band: "budget"
+    unit_cost: 12.0
+    selling_price: 30.0
+    waste_disposal_cost: 2.0
+    shortage_penalty: 15.0
+    shelf_life_hours: 4.5
+    perishability: "medium"
+    max_batch_cap: 195
+    base_demand: 105
+  ITEM-06:
+    name: "Masala Chai & Snack Cup"
+    meal_slot: "evening_snack"
+    price_band: "standard"
+    unit_cost: 14.0
+    selling_price: 35.0
+    waste_disposal_cost: 3.0
+    shortage_penalty: 18.0
+    shelf_life_hours: 2.5
+    perishability: "high"
+    max_batch_cap: 175
+    base_demand: 88

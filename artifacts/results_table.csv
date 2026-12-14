@@ -1,0 +1,6 @@
+model_name,val_mae_est,holdout_mae_est,holdout_rmse_est,holdout_wape_est_pct,holdout_bias_est,holdout_mae_latent_truth,holdout_bias_latent_truth,holdout_pinball_q75,interval_80_coverage_pct
+Seasonal Rolling Baseline (Observed),9.75,9.84,12.93,12.44,-3.63,9.38,-2.52,5.83,
+Naive GBR (Trained on Censored Sales),8.62,13.44,17.53,17.0,-7.71,12.42,-6.6,8.65,
+Ridge Regression (Uncensored Target),10.98,10.17,12.61,12.87,-0.96,9.96,0.16,5.33,
+Random Forest (Uncensored Target),9.15,10.44,12.99,13.21,-1.42,10.21,-0.3,5.58,
+Quantile HGB Champion (Uncensored),8.81,9.51,12.4,12.03,0.82,9.39,1.93,4.55,66.7

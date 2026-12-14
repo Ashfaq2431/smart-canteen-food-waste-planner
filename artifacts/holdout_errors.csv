@@ -1,0 +1,85 @@
+service_date,item_id,item_name,meal_slot,day_type,weather,event_flag,units_prepared,units_sold,unconstrained_demand_est,true_unconstrained_demand,baseline_pred,pred_mean,pred_q10,pred_q90,abs_error,signed_error
+2026-09-24,ITEM-01,Veg Paneer Thali,lunch,exam,cloudy,0,102,63,63.0,63,93.1,102.94,69.66,111.73,39.94,39.94
+2026-09-23,ITEM-02,Masala Dosa,lunch,exam,sunny,0,83,59,59.0,59,79.4,95.65,68.4,107.63,36.65,36.65
+2026-09-22,ITEM-06,Masala Chai & Snack Cup,evening_snack,event,sunny,1,97,97,126.9,119,116.09,95.88,79.73,120.07,31.02,-31.02
+2026-09-25,ITEM-01,Veg Paneer Thali,lunch,exam,sunny,0,97,97,113.3,99,90.2,88.8,75.7,105.92,24.5,-24.5
+2026-09-21,ITEM-01,Veg Paneer Thali,lunch,regular,sunny,0,97,97,111.9,104,92.1,89.82,69.27,108.02,22.08,-22.08
+2026-09-28,ITEM-02,Masala Dosa,lunch,regular,rainy,0,83,66,66.0,66,74.7,87.15,65.76,100.22,21.15,21.15
+2026-10-02,ITEM-05,Samosa Plate,evening_snack,regular,sunny,0,117,117,135.6,118,119.7,115.38,97.41,138.41,20.22,-20.22
+2026-09-29,ITEM-05,Samosa Plate,evening_snack,regular,cloudy,0,129,129,148.3,130,118.5,129.05,100.36,141.62,19.25,-19.25
+2026-09-22,ITEM-04,Veg Puff,evening_snack,event,sunny,1,86,86,112.5,114,105.56,93.27,78.23,115.14,19.23,-19.23
+2026-09-29,ITEM-06,Masala Chai & Snack Cup,evening_snack,regular,cloudy,0,101,79,79.0,79,88.2,97.6,84.3,120.62,18.6,18.6
+2026-10-01,ITEM-01,Veg Paneer Thali,lunch,regular,cloudy,0,99,80,80.0,80,91.8,97.98,68.76,103.86,17.98,17.98
+2026-09-22,ITEM-03,Curd Rice Bowl,lunch,event,sunny,1,62,62,79.0,70,71.55,61.46,54.88,82.63,17.54,-17.54
+2026-09-25,ITEM-06,Masala Chai & Snack Cup,evening_snack,exam,sunny,0,95,95,108.7,102,88.2,92.03,81.18,107.88,16.67,-16.67
+2026-09-29,ITEM-01,Veg Paneer Thali,lunch,regular,cloudy,0,99,99,114.1,113,91.0,97.52,83.53,115.07,16.58,-16.58
+2026-10-03,ITEM-03,Curd Rice Bowl,lunch,weekend,rainy,0,28,20,20.0,20,25.0,36.49,25.49,46.73,16.49,16.49
+2026-09-21,ITEM-02,Masala Dosa,lunch,regular,sunny,0,84,84,96.6,85,78.8,80.59,63.19,98.62,16.01,-16.01
+2026-10-01,ITEM-05,Samosa Plate,evening_snack,regular,cloudy,0,124,106,106.0,106,120.9,121.99,97.8,141.04,15.99,15.99
+2026-10-01,ITEM-04,Veg Puff,evening_snack,regular,cloudy,0,92,65,65.0,65,82.4,80.55,67.03,101.09,15.55,15.55
+2026-09-22,ITEM-05,Samosa Plate,evening_snack,event,sunny,1,119,119,155.5,175,157.13,140.37,99.0,147.19,15.13,-15.13
+2026-09-25,ITEM-03,Curd Rice Bowl,lunch,exam,sunny,0,58,38,38.0,38,53.6,52.21,44.27,58.45,14.21,14.21
+2026-10-04,ITEM-01,Veg Paneer Thali,lunch,weekend,sunny,0,42,31,31.0,31,42.4,44.74,32.41,53.82,13.74,13.74
+2026-09-26,ITEM-05,Samosa Plate,evening_snack,weekend,cloudy,0,55,52,52.0,52,48.8,65.48,56.53,67.31,13.48,13.48
+2026-10-04,ITEM-05,Samosa Plate,evening_snack,weekend,sunny,0,52,52,60.4,53,49.3,47.1,42.18,52.54,13.3,-13.3
+2026-09-25,ITEM-02,Masala Dosa,lunch,exam,sunny,0,77,61,61.0,61,76.3,74.07,62.91,91.33,13.07,13.07
+2026-09-24,ITEM-06,Masala Chai & Snack Cup,evening_snack,exam,cloudy,0,93,87,87.0,87,87.3,99.63,70.29,110.38,12.63,12.63
+2026-09-23,ITEM-06,Masala Chai & Snack Cup,evening_snack,exam,sunny,0,97,97,110.9,103,86.8,98.81,69.17,97.83,12.09,-12.09
+2026-09-30,ITEM-06,Masala Chai & Snack Cup,evening_snack,event,rainy,1,96,96,125.7,160,118.25,137.37,82.59,134.94,11.67,11.67
+2026-09-23,ITEM-01,Veg Paneer Thali,lunch,exam,sunny,0,98,96,96.0,96,92.8,107.4,78.7,115.7,11.4,11.4
+2026-10-04,ITEM-02,Masala Dosa,lunch,weekend,sunny,0,37,28,28.0,28,36.6,39.11,26.96,47.23,11.11,11.11
+2026-09-24,ITEM-05,Samosa Plate,evening_snack,exam,cloudy,0,123,123,148.2,135,115.8,137.22,109.1,147.34,10.98,-10.98
+2026-09-25,ITEM-05,Samosa Plate,evening_snack,exam,sunny,0,121,121,146.2,130,117.9,135.29,109.21,144.83,10.91,-10.91
+2026-09-26,ITEM-06,Masala Chai & Snack Cup,evening_snack,weekend,cloudy,0,45,37,37.0,37,38.2,47.85,39.09,59.03,10.85,10.85
+2026-09-27,ITEM-03,Curd Rice Bowl,lunch,weekend,sunny,0,26,20,20.0,20,25.4,30.68,17.43,46.45,10.68,10.68
+2026-09-24,ITEM-04,Veg Puff,evening_snack,exam,cloudy,0,86,82,82.0,82,81.5,92.66,74.23,92.09,10.66,10.66
+2026-09-29,ITEM-02,Masala Dosa,lunch,regular,cloudy,0,82,68,68.0,68,74.0,78.61,63.57,90.53,10.61,10.61
+2026-10-01,ITEM-02,Masala Dosa,lunch,regular,cloudy,0,75,68,68.0,68,72.0,78.12,60.38,82.06,10.12,10.12
+2026-09-26,ITEM-04,Veg Puff,evening_snack,weekend,cloudy,0,41,34,34.0,34,37.9,42.76,37.36,55.47,8.76,8.76
+2026-09-23,ITEM-04,Veg Puff,evening_snack,exam,sunny,0,90,90,103.2,100,78.8,95.04,78.9,101.34,8.16,-8.16
+2026-09-30,ITEM-01,Veg Paneer Thali,lunch,event,rainy,1,102,102,132.6,124,122.57,124.63,85.41,132.23,7.97,-7.97
+2026-09-30,ITEM-02,Masala Dosa,lunch,event,rainy,1,75,75,95.5,112,98.0,87.62,69.17,91.0,7.88,-7.88
+2026-09-30,ITEM-03,Curd Rice Bowl,lunch,event,rainy,1,54,54,68.8,63,70.2,61.18,44.85,83.04,7.62,-7.62
+2026-09-30,ITEM-05,Samosa Plate,evening_snack,event,rainy,1,125,125,162.9,169,161.45,155.36,104.1,156.12,7.54,-7.54
+2026-09-28,ITEM-01,Veg Paneer Thali,lunch,regular,rainy,0,100,93,93.0,93,90.1,100.31,77.4,114.7,7.31,7.31
+2026-09-27,ITEM-04,Veg Puff,evening_snack,weekend,sunny,0,36,32,32.0,32,37.0,39.12,19.54,48.71,7.12,7.12
+2026-10-02,ITEM-02,Masala Dosa,lunch,regular,sunny,0,73,73,85.2,79,70.8,78.2,60.68,77.95,7.0,-7.0
+2026-09-23,ITEM-05,Samosa Plate,evening_snack,exam,sunny,0,120,120,145.2,159,116.2,138.36,106.82,147.63,6.84,-6.84
+2026-09-21,ITEM-06,Masala Chai & Snack Cup,evening_snack,regular,sunny,0,96,81,81.0,81,87.6,87.43,72.71,107.56,6.43,6.43
+2026-09-21,ITEM-04,Veg Puff,evening_snack,regular,sunny,0,89,85,85.0,85,79.1,78.59,61.66,101.93,6.41,-6.41
+2026-09-26,ITEM-02,Masala Dosa,lunch,weekend,cloudy,0,42,36,36.0,36,36.5,42.35,36.74,56.01,6.35,6.35
+2026-10-02,ITEM-06,Masala Chai & Snack Cup,evening_snack,regular,sunny,0,95,92,92.0,92,91.2,85.73,76.06,107.64,6.27,-6.27
+2026-09-22,ITEM-02,Masala Dosa,lunch,event,sunny,1,85,85,108.3,96,106.78,102.19,79.27,119.63,6.11,-6.11
+2026-09-30,ITEM-04,Veg Puff,evening_snack,event,rainy,1,88,88,115.0,140,110.29,120.71,79.24,124.44,5.71,5.71
+2026-09-29,ITEM-04,Veg Puff,evening_snack,regular,cloudy,0,90,82,82.0,82,82.2,87.65,66.98,107.28,5.65,5.65
+2026-10-01,ITEM-03,Curd Rice Bowl,lunch,regular,cloudy,0,54,52,52.0,52,51.8,57.43,38.78,67.45,5.43,5.43
+2026-09-24,ITEM-02,Masala Dosa,lunch,exam,cloudy,0,85,64,64.0,64,76.9,69.42,59.29,100.01,5.42,5.42
+2026-09-28,ITEM-06,Masala Chai & Snack Cup,evening_snack,regular,rainy,0,95,95,110.0,104,88.5,114.93,71.79,111.48,4.93,4.93
+2026-10-04,ITEM-06,Masala Chai & Snack Cup,evening_snack,weekend,sunny,0,40,32,32.0,32,38.2,36.8,31.14,54.82,4.8,4.8
+2026-09-29,ITEM-03,Curd Rice Bowl,lunch,regular,cloudy,0,56,56,65.1,69,52.2,60.36,49.11,80.27,4.74,-4.74
+2026-10-03,ITEM-04,Veg Puff,evening_snack,weekend,rainy,0,40,40,46.6,51,36.6,50.99,35.55,58.44,4.39,4.39
+2026-09-27,ITEM-01,Veg Paneer Thali,lunch,weekend,sunny,0,44,38,38.0,38,42.8,42.22,27.48,55.89,4.22,4.22
+2026-09-21,ITEM-05,Samosa Plate,evening_snack,regular,sunny,0,124,115,115.0,115,117.0,111.07,94.04,137.96,3.93,-3.93
+2026-09-26,ITEM-03,Curd Rice Bowl,lunch,weekend,cloudy,0,27,27,31.7,29,25.4,35.56,26.07,49.33,3.86,3.86
+2026-10-03,ITEM-06,Masala Chai & Snack Cup,evening_snack,weekend,rainy,0,42,42,48.7,48,38.2,52.11,38.96,61.3,3.41,3.41
+2026-09-28,ITEM-05,Samosa Plate,evening_snack,regular,rainy,0,119,119,137.6,135,118.7,134.23,92.53,141.88,3.37,-3.37
+2026-09-27,ITEM-05,Samosa Plate,evening_snack,weekend,sunny,0,51,49,49.0,49,48.3,45.76,41.14,52.64,3.24,-3.24
+2026-09-28,ITEM-04,Veg Puff,evening_snack,regular,rainy,0,91,91,105.8,94,82.0,102.68,61.35,101.34,3.12,-3.12
+2026-10-04,ITEM-03,Curd Rice Bowl,lunch,weekend,sunny,0,23,23,27.7,24,24.3,30.76,20.54,45.46,3.06,3.06
+2026-10-02,ITEM-01,Veg Paneer Thali,lunch,regular,sunny,0,95,88,88.0,88,92.2,85.11,72.23,111.02,2.89,-2.89
+2026-10-04,ITEM-04,Veg Puff,evening_snack,weekend,sunny,0,36,29,29.0,29,36.3,31.84,27.88,50.59,2.84,2.84
+2026-09-25,ITEM-04,Veg Puff,evening_snack,exam,sunny,0,90,85,85.0,85,81.6,82.28,76.88,100.36,2.72,-2.72
+2026-09-27,ITEM-02,Masala Dosa,lunch,weekend,sunny,0,35,34,34.0,34,36.4,36.71,20.36,47.61,2.71,2.71
+2026-09-24,ITEM-03,Curd Rice Bowl,lunch,exam,cloudy,0,58,50,50.0,50,53.8,51.35,39.12,62.31,1.35,1.35
+2026-10-03,ITEM-05,Samosa Plate,evening_snack,weekend,rainy,0,57,57,65.8,78,49.1,67.12,55.85,76.11,1.32,1.32
+2026-09-22,ITEM-01,Veg Paneer Thali,lunch,event,sunny,1,101,101,131.4,113,124.46,130.18,92.11,135.59,1.22,-1.22
+2026-10-01,ITEM-06,Masala Chai & Snack Cup,evening_snack,regular,cloudy,0,96,92,92.0,92,90.0,91.04,66.88,110.92,0.96,-0.96
+2026-10-03,ITEM-01,Veg Paneer Thali,lunch,weekend,rainy,0,46,46,53.6,47,42.6,54.43,41.83,59.93,0.83,0.83
+2026-09-23,ITEM-03,Curd Rice Bowl,lunch,exam,sunny,0,60,50,50.0,50,53.6,49.21,45.76,68.46,0.79,-0.79
+2026-10-02,ITEM-04,Veg Puff,evening_snack,regular,sunny,0,87,79,79.0,79,83.5,79.63,61.18,93.89,0.63,0.63
+2026-09-27,ITEM-06,Masala Chai & Snack Cup,evening_snack,weekend,sunny,0,39,38,38.0,38,37.9,37.57,26.62,57.59,0.43,-0.43
+2026-10-02,ITEM-03,Curd Rice Bowl,lunch,regular,sunny,0,54,54,63.0,63,52.2,62.58,41.4,63.41,0.42,-0.42
+2026-10-03,ITEM-02,Masala Dosa,lunch,weekend,rainy,0,39,39,45.2,40,36.5,45.52,36.99,55.45,0.32,0.32
+2026-09-26,ITEM-01,Veg Paneer Thali,lunch,weekend,cloudy,0,48,48,55.8,58,42.8,56.03,40.7,59.67,0.23,0.23
+2026-09-28,ITEM-03,Curd Rice Bowl,lunch,regular,rainy,0,59,50,50.0,50,52.0,50.09,45.14,71.24,0.09,0.09
+2026-09-21,ITEM-03,Curd Rice Bowl,lunch,regular,sunny,0,58,57,57.0,57,52.9,56.93,42.48,72.69,0.07,-0.07

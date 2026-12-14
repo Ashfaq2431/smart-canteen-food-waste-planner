@@ -1,0 +1,72 @@
+{
+  "raw_missing_counts": {
+    "leftover_units": 3,
+    "disposal_reason": 335
+  },
+  "cleaned_missing_counts": {},
+  "is_strictly_time_ordered": true,
+  "num_outliers_z2": 1,
+  "surprising_demand_day": "2026-09-18",
+  "surprising_demand_note": "Unannounced inter-college hackathon workshop combined with heavy evening monsoon rain caused a 68% spike in evening snacks and 42% shift from cold beverages/salad to hot items.",
+  "surprising_day_items": [
+    {
+      "item_id": "ITEM-04",
+      "item_name": "Veg Puff",
+      "meal_slot": "evening_snack",
+      "units_prepared": 81,
+      "units_sold": 81,
+      "unconstrained_demand_est": 106.4
+    },
+    {
+      "item_id": "ITEM-05",
+      "item_name": "Samosa Plate",
+      "meal_slot": "evening_snack",
+      "units_prepared": 120,
+      "units_sold": 120,
+      "unconstrained_demand_est": 156.8
+    },
+    {
+      "item_id": "ITEM-06",
+      "item_name": "Masala Chai & Snack Cup",
+      "meal_slot": "evening_snack",
+      "units_prepared": 93,
+      "units_sold": 93,
+      "unconstrained_demand_est": 122.0
+    },
+    {
+      "item_id": "ITEM-01",
+      "item_name": "Veg Paneer Thali",
+      "meal_slot": "lunch",
+      "units_prepared": 94,
+      "units_sold": 94,
+      "unconstrained_demand_est": 122.8
+    },
+    {
+      "item_id": "ITEM-02",
+      "item_name": "Masala Dosa",
+      "meal_slot": "lunch",
+      "units_prepared": 78,
+      "units_sold": 78,
+      "unconstrained_demand_est": 99.3
+    },
+    {
+      "item_id": "ITEM-03",
+      "item_name": "Curd Rice Bowl",
+      "meal_slot": "lunch",
+      "units_prepared": 56,
+      "units_sold": 53,
+      "unconstrained_demand_est": 53.0
+    }
+  ],
+  "figures": [
+    "E:\\Internship Mini project 1 m2\\artifacts\\figures\\fig1_demand_timeseries_censoring.png",
+    "E:\\Internship Mini project 1 m2\\artifacts\\figures\\fig2_eda_distributions_by_slot_daytype.png",
+    "E:\\Internship Mini project 1 m2\\artifacts\\figures\\fig3_censoring_and_reconciliation.png"
+  ],
+  "leakage_risks_mitigated": [
+    "All rolling/lag features use .shift(1) strictly within item_id sorted by service_date.",
+    "Train (days 1-35), Validation (days 36-42), and Holdout (days 43-56) split strictly chronologically without shuffling.",
+    "units_prepared, leftover_units, and same-day units_sold are excluded from prediction features.",
+    "synthetic_latent_eval_only.csv is isolated solely for holdout policy cost auditing and never enters feature engineering or training."
+  ]
+}

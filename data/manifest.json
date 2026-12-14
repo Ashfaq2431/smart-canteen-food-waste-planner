@@ -1,0 +1,38 @@
+{
+  "project_code": "ML-05",
+  "generated_at": "2026-12-14T15:53:10",
+  "source_type": "Transparent synthetic canteen demand log + 2-day observed spot counts (SRS Section 05 compliant)",
+  "license": "CC-BY-4.0 / Academic Use Only (Synthetically generated for ML-05)",
+  "random_seed": 42,
+  "files": {
+    "canteen_daily_log_raw.csv": {
+      "rows": 336,
+      "sha256": "da33078dfa2b459f7b54978c32a4c1926903109b527c4ad6a8988dae5dd0d0a9",
+      "immutable_raw": true
+    },
+    "event_calendar_raw.csv": {
+      "rows": 56,
+      "sha256": "90717cb94b8079b780dea7b2efc6487f3c3b5a55ab94200aac566ca3b66b9426",
+      "immutable_raw": true
+    },
+    "spot_counts_2days.csv": {
+      "rows": 7,
+      "sha256": "30ec7ec32974a8f2aa1529cc14888322a298c83b3ed7d9fa82b7c7b36c63837d",
+      "immutable_raw": true
+    },
+    "synthetic_latent_eval_only.csv": {
+      "rows": 336,
+      "sha256": "36c7930b757408bffbec68c4a579a4872a7b2ef3667cd007401e06848ac95593",
+      "note": "Evaluation-only ground truth; strictly excluded from feature engineering and model training."
+    }
+  },
+  "injected_raw_anomalies": {
+    "mixed_date_formats": 3,
+    "whitespace_casing_inconsistencies": 4,
+    "missing_leftover_units": 3,
+    "unexplained_ledger_mismatches": 2,
+    "documented_disposals": 3,
+    "unplanned_closure_logged_as_regular": "2026-09-04",
+    "surprising_demand_day": "2026-09-18"
+  }
+}

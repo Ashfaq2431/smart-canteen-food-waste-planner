@@ -1,0 +1,49 @@
+{
+  "currency": "INR",
+  "time_horizon_days": 14,
+  "horizon_start": "2026-09-21",
+  "horizon_end": "2026-10-04",
+  "shortage_penalty_multiplier": 1.0,
+  "overage_formula": "leftover_units * (unit_cost + waste_disposal_cost)",
+  "underage_formula": "unmet_units * ((selling_price - unit_cost) + shortage_penalty)",
+  "food_safety_constraints": "Decision-support tool only. No automated food-safety judgments. Kitchen staff must inspect batch temperature, hygiene, and holding times before serving.",
+  "enforce_shelf_life_cap": true,
+  "policy_summary": [
+    {
+      "policy": "Policy A: Seasonal Rolling Baseline",
+      "horizon_days": 14,
+      "total_prep_units": 6335,
+      "total_waste_units": 287,
+      "total_lost_sales_units": 500,
+      "stockout_rate_pct": 50.0,
+      "waste_cost_inr": 9117.0,
+      "lost_sales_cost_inr": 19786.0,
+      "total_mismatch_cost_inr": 28903.0,
+      "net_profit_inr": 126081.0
+    },
+    {
+      "policy": "Policy B: Uncensored ML Median (Q50)",
+      "horizon_days": 14,
+      "total_prep_units": 6702,
+      "total_waste_units": 483,
+      "total_lost_sales_units": 329,
+      "stockout_rate_pct": 35.7,
+      "waste_cost_inr": 13699.0,
+      "lost_sales_cost_inr": 14042.0,
+      "total_mismatch_cost_inr": 27741.0,
+      "net_profit_inr": 127243.0
+    },
+    {
+      "policy": "Policy C: Cost-Aware Safe Quantity (Newsvendor + NFR-01)",
+      "horizon_days": 14,
+      "total_prep_units": 7035,
+      "total_waste_units": 695,
+      "total_lost_sales_units": 208,
+      "stockout_rate_pct": 25.0,
+      "waste_cost_inr": 18387.0,
+      "lost_sales_cost_inr": 9198.0,
+      "total_mismatch_cost_inr": 27585.0,
+      "net_profit_inr": 127399.0
+    }
+  ]
+}

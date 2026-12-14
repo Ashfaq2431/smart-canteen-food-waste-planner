@@ -1,0 +1,2 @@
+service_date,item_id,item_name,day_type,weather,units_prepared,units_sold,unconstrained_demand_est,item_z
+2026-09-20,ITEM-03,Curd Rice Bowl,weekend,sunny,26,16,16.0,-2.021383528151491

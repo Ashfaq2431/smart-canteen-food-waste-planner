@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit_cache/
+artifacts/final_report.html
+*.tmp
+.DS_Store
